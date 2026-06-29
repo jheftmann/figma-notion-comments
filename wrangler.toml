@@ -1,0 +1,14 @@
+name = "figma-notion-comments"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[vars]
+# Override these with `wrangler secret put` for sensitive values
+# FIGMA_PAT = ""
+# NOTION_TOKEN = ""
+# FIGMA_FILE_KEY = ""
+# FIGMA_PAGE_ID = ""
+# NOTION_DATABASE_ID = ""
